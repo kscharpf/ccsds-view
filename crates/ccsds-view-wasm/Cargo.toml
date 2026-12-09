@@ -1,0 +1,15 @@
+[package]
+name = "ccsds-view-wasm"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "WASM bridge for ccsds-view: live FOP-1 <-> FARM-1 COP-1 observatory and CCSDS frame dissector powered by metal-ccsds"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+metal-ccsds = { git = "https://github.com/kscharpf/metal-ccsds.git", tag = "v0.10.0", features = ["core", "tc", "spp", "cop1"] }
+wasm-bindgen = "0.2"
+serde = { version = "1", features = ["derive"] }
+serde-wasm-bindgen = "0.6"

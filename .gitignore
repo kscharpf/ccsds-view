@@ -1,0 +1,7 @@
+/target
+/node_modules
+/dist
+/src/wasm/pkg
+tsconfig.tsbuildinfo
+*.log
+.DS_Store
